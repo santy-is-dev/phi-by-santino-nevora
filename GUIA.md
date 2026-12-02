@@ -157,9 +157,9 @@ Cosas a tener en cuenta:
 - Usá un `primary` oscuro: el texto principal va encima y en el cierre se usa como color de letra sobre un botón blanco.
 - Las tipografías salen de Google Fonts, a través de `@remotion/google-fonts/NombreSinEspacios`.
 - **Logo (opcional):** guardá la imagen en `public/logos/` y agregá `isotipo: { file: "logos/mi-logo.png", w: 120, h: 120 }` (ancho y alto en píxeles, respetando la proporción). Aparece abajo a la derecha.
-- Tu usuario y tu crédito **se escriben en la escena de cierre del guion**. Los campos `handle` y `credit` de la marca no aparecen solos en el video.
+- Tu usuario y tu crédito **se escriben en la escena de cierre del guion**. El archivo de la marca puede tener campos con el mismo nombre (`handle` y `credit`), pero esos **no se muestran en el video**.
 
-> **Cambiá siempre `handle` y `credit`, o el video saldrá con datos que no son tuyos.** Revisalos en la escena de cierre de cada guion (sobre todo si copiaste uno de los incluidos) y en el archivo de tu marca.
+> **Revisá `handle` y `credit` en la escena de cierre de cada guion** (sobre todo si copiaste uno de los incluidos): ahí se escriben el usuario y el crédito que aparecen en el video, y si no los cambiás saldrá con datos que no son tuyos.
 
 - `src/marcas/phi.ts` tiene además ajustes opcionales (formas de fondo, números y dibujo propio de un carácter). Están explicados en `src/sistema/brand.tsx`.
 
