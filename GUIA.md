@@ -84,7 +84,7 @@ cd $HOME\Documents
 **Clonar** es descargar una copia del repositorio:
 
 ```powershell
-git clone URL-DEL-REPOSITORIO
+git clone https://github.com/santy-is-dev/phi-by-santino-nevora.git
 ```
 
 Entrá a la carpeta donde está el sistema de video:

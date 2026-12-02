@@ -27,7 +27,7 @@ Está hecho con [Remotion](https://github.com/remotion-dev/remotion), una herram
 2. Instalá [Git](https://git-scm.com/downloads/win).
 3. Descargá el proyecto:
    ```powershell
-   git clone URL-DEL-REPOSITORIO
+   git clone https://github.com/santy-is-dev/phi-by-santino-nevora.git
    ```
 4. Entrá a la carpeta del video e instalá lo necesario:
    ```powershell
