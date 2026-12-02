@@ -31,7 +31,7 @@ th{background:var(--ink);color:#fff}tr:nth-child(even) td{background:var(--cream
 video{width:100%;max-width:340px;border:2px solid var(--ink);border-radius:14px;box-shadow:6px 6px 0 var(--gold);background:var(--ink);display:block}
 .demo{display:grid;grid-template-columns:auto 1fr;gap:36px;align-items:center}
 footer{background:var(--ink);color:#D6D2C8;padding:36px 0;font-size:15px}footer a{color:#fff}footer strong{color:#fff}
-@media(max-width:760px){.hero .g,.cols,.demo{grid-template-columns:1fr}.hero .iso{display:none}table,thead,tbody,tr,th,td{font-size:14px}}
+@media(max-width:760px){.hero .g,.cols,.demo{grid-template-columns:1fr}.hero .iso{display:none}table,tbody,tr,td{display:block;width:100%}thead{display:none}table{border:0;background:none}tr{border:2px solid var(--ink);border-radius:12px;background:#fff;margin-bottom:14px;padding:6px 14px;box-shadow:4px 4px 0 var(--gold)}tr:nth-child(even) td{background:none}td{border:0;padding:8px 0;font-size:15px}td+td{border-top:1px solid #E4E0D6}td:first-child{font:700 17px/1.3 Gelasio,serif}td:first-child::before{display:none}td::before{content:attr(data-l);display:block;font-size:12px;font-weight:600;color:var(--gray);text-transform:uppercase;letter-spacing:.04em}}
 </style></head><body>
 <header class="hero"><div class="w g"><div>
 <div class="brand"><svg xmlns="http://www.w3.org/2000/svg" viewBox="20 30 60 104" width="17.307692307692307" height="30"><path fill="#D9A93F" fill-rule="evenodd" d="M50 49C67 49 80 63 80 81S67 113 50 113S20 99 20 81S33 49 50 49ZM50 53C39 53 31 65 31 81S39 109 50 109S69 97 69 81S61 53 50 53Z"/><path fill="#D9A93F" d="M46 30H54V129.5C54 131 56 131.8 60 132V134H40V132C44 131.8 46 131 46 129.5V34.5C46 33 44 32.2 40 32V30Z"/></svg> By Santino Nevora</div>
@@ -58,11 +58,11 @@ footer{background:var(--ink);color:#D6D2C8;padding:36px 0;font-size:15px}footer 
 <h2>Cuánto cuesta de verdad</h2>
 <p style="max-width:42em">Lo único que puede costar dinero, y no es obligatorio, es Claude Code.</p>
 <table><thead><tr><th>Pieza</th><th>Costo</th><th>Para qué sirve</th></tr></thead><tbody>
-<tr><td>φ (este proyecto)</td><td>Gratis</td><td>Sistema, guía y ejemplos. Código MIT, documentación CC BY 4.0.</td></tr>
-<tr><td>Node.js y Git</td><td>Gratis</td><td>Hacer funcionar el sistema y descargarlo.</td></tr>
-<tr><td>Remotion</td><td>Gratis para individuos, empresas con fines de lucro de hasta 3 personas y organizaciones sin fines de lucro; las más grandes necesitan licencia.</td><td>Crea el video a partir del código. Conviene leer sus condiciones antes de un uso comercial.</td></tr>
-<tr><td>Claude Code</td><td>Opcional. Requiere un plan pago de Claude o una cuenta de la API, que se cobra por uso.</td><td>Escribir y ajustar guiones con ayuda. Todo se puede hacer a mano.</td></tr>
-<tr><td>Voz en off</td><td>Tu voz es gratis; los servicios de texto a voz tienen un límite gratuito y luego son de pago.</td><td>Opcional.</td></tr></tbody></table>
+<tr><td data-l="Pieza">φ (este proyecto)</td><td data-l="Costo">Gratis</td><td data-l="Para qué sirve">Sistema, guía y ejemplos. Código MIT, documentación CC BY 4.0.</td></tr>
+<tr><td data-l="Pieza">Node.js y Git</td><td data-l="Costo">Gratis</td><td data-l="Para qué sirve">Hacer funcionar el sistema y descargarlo.</td></tr>
+<tr><td data-l="Pieza">Remotion</td><td data-l="Costo">Gratis para individuos, empresas con fines de lucro de hasta 3 personas y organizaciones sin fines de lucro; las más grandes necesitan licencia.</td><td data-l="Para qué sirve">Crea el video a partir del código. Conviene leer sus condiciones antes de un uso comercial.</td></tr>
+<tr><td data-l="Pieza">Claude Code</td><td data-l="Costo">Opcional. Requiere un plan pago de Claude o una cuenta de la API, que se cobra por uso.</td><td data-l="Para qué sirve">Escribir y ajustar guiones con ayuda. Todo se puede hacer a mano.</td></tr>
+<tr><td data-l="Pieza">Voz en off</td><td data-l="Costo">Tu voz es gratis; los servicios de texto a voz tienen un límite gratuito y luego son de pago.</td><td data-l="Para qué sirve">Opcional.</td></tr></tbody></table>
 <div class="note"><strong>Lo que φ no promete.</strong> No promete videos virales ni reemplaza a quien edita video profesionalmente. Es un proyecto personal en su versión 1.0: puede haber cosas que fallen o cambien.</div>
 </div></section>
 
