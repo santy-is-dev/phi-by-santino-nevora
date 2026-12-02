@@ -317,6 +317,10 @@ La primera vez que generás una imagen o un video, Remotion puede descargar un n
 | Las letras se ven distintas o falla al cargar tipografías | Las tipografías se bajan de internet | Revisá la conexión y probá otra vez. |
 | El puerto 3000 está ocupado | Otro programa o un Studio abierto lo usa | Cerrá la otra terminal. Mirá en la pantalla qué dirección se abrió (sin verificar). |
 
+**Rutas muy largas en Windows:** si ves `Failed to launch the browser process ... ENOENT`, puede que la ruta de la carpeta del proyecto sea muy larga (más de unos 200 caracteres en total).
+En ese caso, el navegador que descarga Remotion queda en una ruta que supera el límite de 260 caracteres de Windows y no puede abrirse.
+**Solución:** cloná el proyecto en una ruta corta, por ejemplo `C:\phi`, con `git clone https://github.com/santy-is-dev/phi-by-santino-nevora.git C:\phi`, y volvé a correr `npm install` dentro de `C:\phi\video`.
+
 ## Nota para Mac
 
 La terminal se llama **Terminal** (buscala con `Cmd + Espacio`). Instalá Node.js LTS desde la misma página, con el instalador para macOS. Para Git, escribí `git --version`: si no está, macOS suele ofrecer instalarlo (sin verificar). Los comandos `git`, `npm` y `npx` son los mismos; en las rutas usá `/` en lugar de `\`, y para ir a Documentos escribí `cd ~/Documents`. Para instalar Claude Code en la terminal no uses el comando de PowerShell: la app de escritorio, con su pestaña **Code**, también está para macOS. Esta guía no se probó en una Mac (sin verificar).
