@@ -1,0 +1,3 @@
+(Carpeta de ejemplo: borrala o usala de molde.)
+Me gusta: el texto entra rápido palabra por palabra, cortes cada 2 segundos, sonido de "pop" en cada palabra clave.
+No quiero: los emojis ni los filtros de color de ese creador.

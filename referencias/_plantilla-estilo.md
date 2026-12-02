@@ -1,0 +1,14 @@
+# Estilo: <nombre>
+- **Fuente / quién lo hizo:** 
+- **Aplica a:** (tu marca) / todas
+- **Duración y formato:** 
+- **Ritmo:** (cuántos cortes, qué tan rápido entra el texto, pausas)
+- **Texto en pantalla:** (tamaño, posición, animación, cuántas palabras a la vez)
+- **Color y fondo:** 
+- **Elementos visuales / ilustración:** 
+- **Transiciones:** 
+- **Sonido y música:** (qué efectos, cuándo, volumen relativo)
+- **Gancho (primeros 3 s) y cierre:** 
+- **Qué tomar:** 
+- **Qué NO copiar:** 
+- **Cómo se traduce al sistema:** (escenas/ilustraciones que ya existen y cuáles faltarían)

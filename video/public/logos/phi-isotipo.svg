@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1618" viewBox="0 0 100 161.8">
+  <!-- Isotipo de φ By Santino Nevora: dibujo original. Marco exterior 100 x 161,8 (1 : 1,618), fondo transparente. -->
+  <rect x="2.5" y="2.5" width="95" height="156.8" fill="none" stroke="#D9A93F" stroke-width="5"/>
+  <g fill="#D9A93F">
+    <!-- cuenco con contraste de serif: lados gruesos, arriba y abajo finos -->
+    <path fill-rule="evenodd" d="M50 49C67 49 80 63 80 81S67 113 50 113S20 99 20 81S33 49 50 49ZM50 53C39 53 31 65 31 81S39 109 50 109S69 97 69 81S61 53 50 53Z"/>
+    <!-- asta con remates -->
+    <path d="M46 30H54V129.5C54 131 56 131.8 60 132V134H40V132C44 131.8 46 131 46 129.5V34.5C46 33 44 32.2 40 32V30Z"/>
+  </g>
+</svg>
