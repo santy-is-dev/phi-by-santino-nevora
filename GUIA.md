@@ -61,7 +61,7 @@ Al terminar, **cerrá y volvé a abrir PowerShell** y repetí el paso 2.
 
 Hay dos formas de usarlo:
 
-- **En la app de escritorio de Claude:** abrí la pestaña **Code** (la del símbolo `</>` (sin verificar)) y elegí la carpeta del proyecto. No necesita instalar nada más para usar esa pestaña.
+- **En la app de escritorio de Claude:** abrí la pestaña **Code** (en la versión actual aparece con el símbolo `</>`; si ves solo íconos, pasá el mouse por encima para ver el nombre) y elegí la carpeta del proyecto. No necesita instalar nada más para usar esa pestaña.
 - **En la terminal:** instalalo con este comando de PowerShell:
   ```powershell
   irm https://claude.ai/install.ps1 | iex
@@ -315,7 +315,7 @@ La primera vez que generás una imagen o un video, Remotion puede descargar un n
 | La pantalla muestra un error después de editar | Suele faltar una coma, una comilla o una llave | Leé el mensaje, que indica archivo y línea. También podés correr `npm run lint`. |
 | La voz no suena o da error de archivo | El audio no está en `public/` o el nombre no coincide | En `file` va solo el nombre (`mi-voz.mp3`), sin `public/`. |
 | Las letras se ven distintas o falla al cargar tipografías | Las tipografías se bajan de internet | Revisá la conexión y probá otra vez. |
-| El puerto 3000 está ocupado | Otro programa o un Studio abierto lo usa | Cerrá la otra terminal. Mirá en la pantalla qué dirección se abrió (sin verificar). |
+| El puerto 3000 está ocupado | Ya hay un Studio abierto | Desde la misma carpeta aparece `Already running at http://localhost:3000` y no se abre otro: usá esa dirección. Desde otra carpeta aparece `Port 3000 is busy, trying another.` y arranca en `http://localhost:3001`; en mi prueba, ese segundo Studio después se cerró con `memory allocation ... failed`, así que conviene dejar uno solo abierto. |
 
 **Rutas muy largas en Windows:** si ves `Failed to launch the browser process ... ENOENT`, puede que la ruta de la carpeta del proyecto sea muy larga (más de unos 200 caracteres en total).
 En ese caso, el navegador que descarga Remotion queda en una ruta que supera el límite de 260 caracteres de Windows y no puede abrirse.
@@ -323,7 +323,7 @@ En ese caso, el navegador que descarga Remotion queda en una ruta que supera el 
 
 ## Nota para Mac
 
-La terminal se llama **Terminal** (buscala con `Cmd + Espacio`). Instalá Node.js LTS desde la misma página, con el instalador para macOS. Para Git, escribí `git --version`: si no está, macOS suele ofrecer instalarlo (sin verificar). Los comandos `git`, `npm` y `npx` son los mismos; en las rutas usá `/` en lugar de `\`, y para ir a Documentos escribí `cd ~/Documents`. Para instalar Claude Code en la terminal no uses el comando de PowerShell: la app de escritorio, con su pestaña **Code**, también está para macOS. Esta guía no se probó en una Mac (sin verificar).
+La terminal se llama **Terminal** (buscala con `Cmd + Espacio`). Instalá Node.js LTS desde la misma página, con el instalador para macOS. Para Git, escribí `git --version`: si no está instalado, macOS te ofrece instalarlo. Los comandos `git`, `npm` y `npx` son los mismos; en las rutas usá `/` en lugar de `\`, y para ir a Documentos escribí `cd ~/Documents`. Para instalar Claude Code en la terminal no uses el comando de PowerShell: la app de escritorio, con su pestaña **Code**, también está para macOS. Probé el sistema en Windows. En Mac tomá estos pasos como una orientación; si algo falla, abrí un Issue en el repositorio.
 
 ---
 

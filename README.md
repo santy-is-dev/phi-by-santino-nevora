@@ -44,9 +44,9 @@ Está hecho con [Remotion](https://github.com/remotion-dev/remotion), una herram
 
 Si PowerShell responde que "la ejecución de scripts está deshabilitada en este sistema", escribí `npm.cmd` en lugar de `npm` (y `npx.cmd` en lugar de `npx`).
 
-## Tu primer reel en unos 10 minutos
+## Tu primer reel
 
-El tiempo es orientativo, sin voz en off y con todo ya instalado (sin verificar).
+Este primer reel no usa voz en off y da por hecho que ya instalaste todo.
 
 1. Dentro de `video/`, creá el archivo `src/reels/mi-primer-reel.ts` con esto:
 
